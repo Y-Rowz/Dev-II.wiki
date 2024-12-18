@@ -54,10 +54,10 @@ Le projet d’automatisation de gestion d’inventaire est conçu pour être sim
 
 #### Outils exploités
 - **ChatGPT** :
-  - Utilisé pour concevoir les scripts initiaux, affiner le code, et résoudre les obstacles techniques.
+  - Utilisé pour générer des scripts de base, affiner le code et résoudre les problèmes techniques rencontrés au fil du développement. Par exemple, il a été d'une grande aide pour créer les fonctions d'importation CSV et pour résoudre les erreurs liées aux fichiers mal formatés. il a également proposé des améliorations pour rendre le code plus efficace et mieux structuré.
 
 - **ClaudeAI** :
-  - Contribué à la création des conditions PRE/POST, à l'amélioration du code et à la rédaction des tests unitaires.
+  - J’ai utilisé ClaudeAI pour automatiser la création des conditions PRE/POST et pour affiner des morceaux de code en particulier. Il m’a aussi aidé à rédiger des tests unitaires plus complets et à détecter des erreurs logiques que je n'avais pas repérées. Le traitement des cas de tests complexes a été facilité par ses suggestions
 
 - **Matplotlib** :
   - Utilisé pour générer les graphiques destinés aux rapports Excel.
