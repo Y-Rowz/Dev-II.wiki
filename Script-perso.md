@@ -13,40 +13,46 @@ Le projet d’automatisation de gestion d’inventaire est conçu pour être sim
 #### Importation et gestion des fichiers CSV
 - **Regroupement automatique** des fichiers CSV soumis par l’utilisateur dans une base consolidée.
 - **Validation des données** : vérification des colonnes et du format des fichiers.
-- **Messages d'erreur détaillés** en cas de fichier non conforme.
+- **Messages d'erreur détaillés** en cas de fichier non conforme ou de format incorrect.
+- **Gestion flexible des chemins** : ajout automatique d'une extension correcte si manquante.
 
 #### Recherche avancée dans l’inventaire
 - **Filtres de recherche** : par nom de produit, catégorie ou plage de prix.
 - **Recherche intuitive**, insensible à la casse, pour maximiser l’ergonomie.
-- **Exportation des résultats** sous forme de tableau, avec possibilité de les sauvegarder dans un fichier.
+- **Tri automatique des résultats** par quantité décroissante.
+- **Exportation des résultats** sous forme de tableau CSV ou Excel.
 
 #### Analyse et génération de rapports
 - **Indicateurs clés** : valeur globale du stock, répartition des articles par catégorie.
-- **Rapports détaillés** exportés en format Excel, comprenant :
-  - Une feuille récapitulative des statistiques globales.
-  - Une feuille contenant les données brutes.
-  - Une feuille présentant des graphiques de visualisation.
-- **Graphiques générés avec Matplotlib** pour une représentation soignée des données.
+- **Rapports PDF détaillés** comprenant :
+  - Une section statistique des valeurs totales et des quantités globales.
+  - Une section détaillant les articles par catégorie.
+  - Un graphique généré automatiquement pour illustrer la répartition des stocks.
+- **Graphiques générés avec Matplotlib** pour une représentation soignée des données, avec des options pour personnaliser les formats de sortie (.png, .jpg).
 
 #### Interface utilisateur en ligne de commande
-- **Menu interactif** conçu pour flidifier la navigation
-- Notifications claires en cas d’erreurs ou pour confirmer les actions de l’utilisateur.
+- **Messages explicites et intuitifs** pour guider l’utilisateur.
+- **Notifications claires** en cas d’erreurs ou pour confirmer les actions de l’utilisateur (exemple : absence de fichiers graphiques ou CSV dans un dossier).
+- **Gestion d’erreurs robuste**, incluant la prise en charge des fichiers vides, des formats incorrects ou des colonnes manquantes.
 
 #### Tests
 - **Validation des fonctionnalités principales** :
   - Importation et fusion des fichiers CSV.
   - Recherche et filtrage selon différents critères.
-  - Création de rapports (Excel et graphiques).
-- Tests spécifiques pour gérer des cas particuliers tels que des fichiers CSV vides ou incorrectement formatés.
+  - Génération de rapports (PDF, graphiques).
+- **Cas limites testés** : fichiers CSV vides, colonnes manquantes, ou extensions de fichier incorrectes.
 
 #### Potentiel d’évolution
 - **Code modulable** facilitant l’ajout de nouvelles fonctionnalités :
-  - Intégration d’une base de données relationnelle.
-  - Envoi automatisé des rapports par e-mail.
+  - Intégration d’une base de données relationnelle pour une gestion plus avancée.
+  - Envoi automatisé des rapports par e-mail ou sur des plateformes cloud.
+  - Ajout de combinaisons avancées dans les recherches (mots-clés multiples, opérateurs booléens).
+  - Adaptation pour un format de données plus flexible.
 
 #### Limites actuelles
-- Les recherches ne prennent pas encore en charge les **combinaisons avancées** (par exemple, associer un mot-clé avec une catégorie).
-- Les fichiers CSV doivent respecter un format pré établi (Nom, Quantité, Prix, Catégorie). Une gestion plus flexible est envisageable dans de futures versions.
+- Les recherches ne prennent pas encore en charge les **opérations booléennes** avancées (exemple : rechercher "Produit A" uniquement dans une certaine catégorie).
+- Les fichiers CSV doivent respecter un format prédéfini (Nom, Quantité, Prix Unitaire (€), Catégorie).
+- Le programme ne gère pas encore l’**internationalisation des devises** ou des unités de mesure.
 
 ---
 
